@@ -9,6 +9,8 @@ showComments: true
 heroStyle: background
 draft: false
 ---
+{{< youtube 3GfNFVNkW9M >}}
+
 *How to Open Up* is an interactive artwork centred on an odd DVD player with an anxious soul of its own. Having modified its body in solitude, it is aching for human presence — but will you show it the gentleness it asks for?
 
 ![](/images/2026/adrian-nirk/ebf061934377ea07be972f6e.jpeg)
