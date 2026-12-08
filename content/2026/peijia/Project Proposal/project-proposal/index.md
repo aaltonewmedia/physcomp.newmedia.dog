@@ -1,6 +1,9 @@
 ---
 title: Project Proposal
 date: 2026-11-12T14:08:00Z
+authors:
+  - peijia
+image: /images/2026/peijia/301dc9628fed7fce397a69f7.jpg
 showBgImage: true
 showComments: true
 heroStyle: background
