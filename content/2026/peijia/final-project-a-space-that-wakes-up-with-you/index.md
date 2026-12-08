@@ -49,18 +49,14 @@ For the sound interaction, I use p5.js and audio recording functionality to let 
 
 ## 4. Challenges and What I Learned
 
-During the process, I spent quite a lot of time trying to make the sensors, Pico, LED strip, and website work together. Sometimes the sensor was connected but the data did not show up correctly in the browser. I also had problems with the LED strip and the gesture sensor. I had to go back and check the connections and code several times. It was sometimes frustrating, but it also helped me understand how the different parts actually communicate with each other.
+One of the biggest challenges was getting all the hardware and software to work together. I had some problems with the sensor connections, serial communication, and LED strip, so I had to check and adjust my code several times.
 
-Another thing I spent time on was deciding how the website should react to distance. At first, I mainly thought about two situations: someone is there or nobody is there. But when I started testing it, I felt that switching directly between sleep mode and active mode was too sudden. I wanted the website to feel more natural, so I changed it to respond gradually. I used `lerp()` to make the background colour, cloud size, movement, and rain change smoothly as someone gets closer or moves away.
-
-I also found that having several interactions in one project was more complicated than I expected. I had to make sure that the distance sensor, gesture sensor, LED animation, and sound interaction could each work properly without interfering with one another. Through this process, I became more comfortable working with Arduino, JavaScript, sensors, and the communication between hardware and software.
+I also realised that switching directly between sleep mode and active mode felt too sudden. I wanted the website to respond more naturally, so I used `lerp()` to make the visual changes gradual. Through this process, I learned more about working with sensors, Arduino, JavaScript, and connecting physical input with digital interactions.
 
 ## 5. Reflection
 
-When I started this project, I mainly wanted to make a website that could sense when someone was nearby. But as I developed it, I became more interested in the feeling of the interaction itself.
+During this project, I became interested in the idea that a website does not always have to wait for someone to click or interact with it directly. It can also respond to someone's physical presence.
 
-I like the idea that the website does not just wait for someone to click something. It can change even when the person is not directly interacting with it. Someone simply approaching the computer can make the space brighter, busier, and more active. I wanted to create the feeling that the website is not just being opened by someone, but is slowly waking up because someone has arrived.
+I wanted to create a space that feels like it slowly wakes up when someone approaches. By combining the website with the LED strip, I could also extend this experience beyond the screen and into the surrounding environment.
 
-I think the combination of the screen and the LED strip also helped make this idea more interesting. The interaction is no longer limited to what happens inside the browser. It extends to the space around the computer.
-
-There are still things I would like to improve, especially the timing and responsiveness of some interactions. But overall, this project gave me a chance to experiment with connecting physical input and digital experiences. It also made me think differently about what a website can be. Instead of being something that only responds to direct commands, it can have its own changing behaviour and react to the presence of people around it.
+I would still like to improve some of the interactions, but I am happy that I could turn this idea into a working project.
