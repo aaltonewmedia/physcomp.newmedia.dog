@@ -3,11 +3,11 @@ title: week 01
 date: 2026-10-26T22:00:00Z
 authors:
   - peijia
+image: /images/2026/peijia/3ff07fdb02a3c203457a862d.jpg
 showBgImage: false
 showComments: true
 heroStyle: background
 draft: false
-image: /images/2026/peijia/mvqtofmj-kcw3l9ty.jpg
 ---
 ```
 int btn;
