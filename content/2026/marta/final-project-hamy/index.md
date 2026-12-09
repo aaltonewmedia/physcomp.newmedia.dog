@@ -42,7 +42,7 @@ I also changed the camera position from my initial sketches. I first planned to 
 
 The point I reached for this course is a prototype of the lamp that is a bit wobbly, but manages to follow the user's hand in real time, tracking it with the ml5.js library. The XIAO sends the video to my computer through a Wi-Fi connection; the video is processed, and the computer sends back the angle of the motors to the Pico through Bluetooth. I was not able to make the software decide which angle to assign to each motor, so I had to create a calibration. The video stream is divided into 12 cells, and for each one of them I've manually assigned the rotation angle of the motor. The software searches for where the hand is based on the grid, and sends back the pre-decided angles. This solution works but does not take into consideration possible de-calibrations of the shade position.
 
-![](/images/2026/marta/54ebc06f7df983cb652bbd80.jpg)
+![](/images/2026/marta/a4c63197f3053b5c816a2822.jpg)
 
 Outside of this course, I've been implementing a more intelligent brain for the lamp using Claude Code Opus 5.5, which combines real-time hand movement analysis with MediaPipe and cyclical frame analysis using gemma3:4b, which runs locally on my computer via Ollama. At the moment I reached a prototype that can also analyse what the user is doing on the desk and change the light emission based on whether the user is reading a book, using a computer, or scrolling on the phone. I've documented this part (that I consider done outside the course, since I heavily used AI coding agents) on my personal website: [https://martazannoni.it/projects/hamy.php?lang=en](https://martazannoni.it/projects/hamy.php?lang=en)
 
