@@ -37,7 +37,7 @@ The point I reached for this course is a prototype of the lamp that is a bit wob
 
 ![](/images/2026/marta/54ebc06f7df983cb652bbd80.jpg)
 
-Outside of this course, I've been implementing a more intelligent brain for the lamp using Claude Code Opus 5.5, which combines real-time hand movement analysis with MediaPipe and cyclical frame analysis using gemma3:4b, which runs locally on my computer via Ollama. At the moment I reached a prototype that can also analyse what the user is doing on the desk and change the light emission based on whether the user is reading a book, using a computer, or scrolling on the phone. I've documented this part (that I consider done outside the course, since I heavily used AI coding agents) on my personal website: [https://martazannoni.it/projects/hamy.php](https://martazannoni.it/projects/hamy.php)
+Outside of this course, I've been implementing a more intelligent brain for the lamp using Claude Code Opus 5.5, which combines real-time hand movement analysis with MediaPipe and cyclical frame analysis using gemma3:4b, which runs locally on my computer via Ollama. At the moment I reached a prototype that can also analyse what the user is doing on the desk and change the light emission based on whether the user is reading a book, using a computer, or scrolling on the phone. I've documented this part (that I consider done outside the course, since I heavily used AI coding agents) on my personal website: [https://martazannoni.it/projects/hamy.php?lang=en](https://martazannoni.it/projects/hamy.php?lang=en)
 
 In the future I would like to do a 2.0 version of the lamp, with a steadier shape, cleaner cable management, and possibly considering using only one board to control both the camera and the motors.
 
