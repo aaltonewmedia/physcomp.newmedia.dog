@@ -10,6 +10,13 @@ draft: false
 ---
 ![](/images/2026/marta/7632d82f2a0a245378be58f6.webp)
 
+```
+<video controls playsinline preload="metadata" style="width: 100%; height: auto;">
+  <source src="https://martazannoni.it/assets/images/hamy/hamy-lettura-03.mp4" type="video/mp4">
+  Il browser non supporta la riproduzione video.
+</video>
+```
+
 > “When you walk up to your computer, does the screen saver stop and the working windows reveal themselves? Does it even know if you are there? How hard would it be to change this? Is it not ironic that, in this regard, a motion-sensing light switch is “smarter” than any of the switches in the computer…?
 >
 > Buxton, W. Living in augmented reality: Ubiquitous media and reactive environments. Video Mediated Communication. K. Finn, A. Sellen, and S. Wilber (eds.). Erlbaum, Hillsdale, N.J, 1997.
