@@ -23,9 +23,9 @@ At the same time, there is a thin line between user-aware objects in space and m
 
 The structure of the lamp is made of wooden rods tied with orange leather cord, with a 3D-printed base and joints. The lamp uses two boards: a Raspberry Pi W2 that sits inside the base and a XIAO ESP32S3 with a camera module mounted at the end of the horizontal arm. The Pico controls the two motors that move the lampshade, one to rotate it and one to tilt it. While, the XIAO gets the live stream and sends it to the computer through Wi-Fi. The XIAO and the motors share the power and the ground cable, while the LED uses its own cables. The cables run along the arms down into the base.
 
-The main challenges I faced during this project came mainly from the physical prototyping rather than the coding. In particular, balancing the lamp structure was difficult given its long, thin arms and moving lampshade, which make the structure feel unstable. Also, at times, the lampshade trembles. This may be because the current motors do not provide enough torque to hold and move the head steadily. A larger capacitor might help reduce the tremor, but I didn't have time to test it.
+The main challenges I faced during this project came mainly from the physical prototyping rather than the coding. In particular, balancing the lamp structure was difficult given its long, thin arms and moving lampshade, which make the structure feel unstable. Also, at times, the lampshade trembles. This may be because the current motors do not provide enough torque to hold and move the head steadily. A larger capacitor might help reduce the tremor, but I didn't have time to test it.  
 
-![](/images/2026/marta/99f498585882845236bf5f6c.jpg)
+![](/images/2026/marta/d9e4ac2597d51267597def28.webp)
 
 The lampshade required the most development because it has to hold the two motors and the LED ring while remaining light enough for the structure to support. Fitting these components together involved several adjustments to the 3d model. Cable routing was another challenge: the wires need to run along the arms and down into the base without restricting the lamp’s movement or adding too much weight to the structure. The day of the presentation, I couldn't understand why the lampshade was not moving much; later I discovered that the cables were too tight and they were limiting the movements.
 
@@ -37,7 +37,7 @@ The point I reached for this course is a prototype of the lamp that is a bit wob
 
 ![](/images/2026/marta/54ebc06f7df983cb652bbd80.jpg)
 
-Outside of this course, I've been implementing a more intelligent brain for the lamp using Claude Code Opus 5.5, which combines real-time hand movement analysis with MediaPipe and cyclical frame analysis using gemma3:4b, which runs locally on my computer via Ollama. At the moment I reached a prototype that can also analyse what the user is doing on the desk and change the light emission based on whether the user is reading a book, using a computer, or scrolling on the phone. I've documented this part (that I consider done outside the course, since I heavily used AI coding agents) on my personal website: [https://martazannoni.it](https://martazannoni.it).
+Outside of this course, I've been implementing a more intelligent brain for the lamp using Claude Code Opus 5.5, which combines real-time hand movement analysis with MediaPipe and cyclical frame analysis using gemma3:4b, which runs locally on my computer via Ollama. At the moment I reached a prototype that can also analyse what the user is doing on the desk and change the light emission based on whether the user is reading a book, using a computer, or scrolling on the phone. I've documented this part (that I consider done outside the course, since I heavily used AI coding agents) on my personal website: [https://martazannoni.it/projects/hamy.php](https://martazannoni.it/projects/hamy.php)
 
 In the future I would like to do a 2.0 version of the lamp, with a steadier shape, cleaner cable management, and possibly considering using only one board to control both the camera and the motors.
 
