@@ -2,7 +2,7 @@
 title: Project Proposal
 date: 2026-11-12T13:22:00Z
 authors:
-  - Carolina
+  - Carolina Cardoso
 image: /images/2026/carolina/mwdj1sq1-qbpgsxch.jpg
 bgimage: /images/2026/carolina/mwdj1sq1-qbpgsxch.jpg
 showBgImage: true
@@ -12,7 +12,7 @@ draft: false
 ---
 ### The idea
 
-What translations to ++sound++ and ++visuals++ can result from one's movement on a bed?  
+What translations to **sound** and **visuals** can result from one's movement on a bed?  
 
 ### The technology
 
@@ -21,9 +21,9 @@ For this project I think I would need:
 - 1 Raspberry Pie Pico 2W;
 - 4 Force-Sensitive Resistors;
 - 1 Grid Eye Infrared Breakout AMG8833;
-- 1 Laptop with TouchDesigner, PlugData/PureData and Arduino IDE;  
+- 1 Laptop with TouchDesigner, PlugData/PureData and Arduino IDE;
 
-### The slides shown during class  
+### The slides shown during class
 
 ![](/images/2026/carolina/slides/mwdhxajl-a238mxz3.jpg)
 
