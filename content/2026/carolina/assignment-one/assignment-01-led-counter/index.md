@@ -2,7 +2,7 @@
 title: "Assignment 01: LED Counter"
 date: 2026-10-29T22:08:00Z
 authors:
-  - Carolina
+  - Carolina Cardoso
 image: /images/2026/carolina/mvusp3ca-67cn5ma0.jpg
 bgimage: "![](/images/2026/carolina/mvusp3ca-67cn5ma0.jpg)"
 showBgImage: true
