@@ -33,6 +33,8 @@ The player can also shift their weight on the balance board to influence the cha
 
 Although moving our own limbs is usually something we do without consciously thinking about it, controlling each limb individually through a physical interface makes coordination a conscious and sometimes surprisingly difficult task.
 
+![f2e091c9eff7d9957dfef88553443e4.jpg](/images/2026/jin/3fcb22892a4522ec2263a4d5.jpg)
+
 ## / Design &amp; Development
 
 In my initial prototype, I used **4 bananas** as capacitive touch inputs, each representing one limb of the virtual character. **A separate potentiometer** was used to control the rotation angle of the selected limb. The idea was to select a limb by touching a banana with one hand while adjusting its angle with the other.
@@ -64,6 +66,10 @@ One of the main technical challenges was connecting the physical inputs to the v
 - Prototype circuit boards and laser-cut plywood
 
 **Communication:** USB serial and UDP over Wi-Fi
+
+![c21ef3c7172c37e85de9734e3f73830.jpg](/images/2026/jin/f3802a57910a004ea19a7b5e.jpg)
+
+![5acb262593a2cb37ebac7aaa6c375d4.jpg](/images/2026/jin/6f9e8b46f3d4f67e537c315a.jpg)
 
 ## Reflection
 
