@@ -1,17 +1,29 @@
 ---
 title: Project Proposal
 date: 2026-11-12T13:22:00Z
+authors:
+  - Carolina
+image: /images/2026/carolina/mwdj1sq1-qbpgsxch.jpg
+bgimage: /images/2026/carolina/mwdj1sq1-qbpgsxch.jpg
 showBgImage: true
 showComments: true
 heroStyle: background
 draft: false
-bgimage: /images/2026/carolina/mwdj1sq1-qbpgsxch.jpg
-image: /images/2026/carolina/mwdj1sq1-qbpgsxch.jpg
 ---
-### The slides shown during class
+### The idea
 
-*these slides will be written down here in more detail after class :)*  
-link to the slides: [https://drive.google.com/file/d/1Nxi8wshhnNguBiEnrWJHPnckXuM2DxLI/view?usp=drive_link](https://drive.google.com/file/d/1Nxi8wshhnNguBiEnrWJHPnckXuM2DxLI/view?usp=drive_link)  
+What translations to ++sound++ and ++visuals++ can result from one's movement on a bed?  
+
+### The technology
+
+For this project I think I would need:
+
+- 1 Raspberry Pie Pico 2W;
+- 4 Force-Sensitive Resistors;
+- 1 Grid Eye Infrared Breakout AMG8833;
+- 1 Laptop with TouchDesigner, PlugData/PureData and Arduino IDE;  
+
+### The slides shown during class  
 
 ![](/images/2026/carolina/slides/mwdhxajl-a238mxz3.jpg)
 
@@ -42,4 +54,3 @@ link to the slides: [https://drive.google.com/file/d/1Nxi8wshhnNguBiEnrWJHPnckXu
 ![](/images/2026/carolina/slides/mwdhvn4y-fuwv96ud.jpg)
 
 ![](/images/2026/carolina/mwdj1sq1-qbpgsxch.jpg)
-
