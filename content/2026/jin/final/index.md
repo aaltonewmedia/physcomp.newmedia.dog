@@ -47,7 +47,7 @@ I wanted the difficulty to come from coordinating the virtual body, rather than 
 
 ## / Technical Implementation
 
-The game was developed using JavaScript.
+The game was developed in JavaScript using Matter.js for physics simulation and inverse kinematics (IK) for character movement.
 
 The hardware system consists of 2 Raspberry Pi Pico 2 W. One is connected to four illuminated rotary encoders, while the other is connected to an MSA311 accelerometer mounted on the balance board.
 
