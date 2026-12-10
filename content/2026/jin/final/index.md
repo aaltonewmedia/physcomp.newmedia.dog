@@ -1,5 +1,5 @@
 ---
-title: final
+title: Final Project
 date: 2026-12-10T16:27:00Z
 authors:
   - Jin
