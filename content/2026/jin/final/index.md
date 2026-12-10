@@ -11,6 +11,8 @@ draft: false
 ---
 # LITTLE CLIMBER
 
+![7439d38547403a34771a106c12c0d24.jpg](/images/2026/jin/9b4104408396ea33bd00ca36.jpg)
+
 ## / Project Overview
 
 Little Climber is an experimental climbing game that explores body coordination, balance, and the relationship between physical and virtual experiences.
@@ -65,10 +67,8 @@ One of the main technical challenges was connecting the physical inputs to the v
 
 ## Reflection
 
-This was my first time using the Arduino and developing a project between hardware and software.
-
-One of the things I enjoyed most during the course was experimenting with different sensors. I found it particularly interesting to see how physical actions could be translated into data.
+This was my first time using the Arduino and developing a project between hardware and software. One of the things I enjoyed most during the course was experimenting with different sensors. I found it particularly interesting to see how physical actions could be translated into data.
 
 I relied heavily on AI-assisted coding throughout the project, especially when developing the game mechanics and working with unfamiliar programming concepts. However, I also realised that generating code was only one part of the process. Understanding the logic, identifying problems, testing physical components, and making design decisions still required continuous experimentation.
 
-If I were to continue developing this project, I would start by asking why people would want to play this game in the first place. The current version is largely based on my own interests, assumptions, and understanding of what makes climbing enjoyable. I would like to further investigate the game mechanics. At the same time, I would like to refine the physical interaction to make it more intuitive, responsive, and fluid.
+If I were to continue developing this project, I would start by asking why people would want to play this game. The current version is largely based on my own interests. I would like to further investigate the game mechanics. At the same time, I would like to refine the physical interaction to make it more intuitive, responsive, and fluid.
