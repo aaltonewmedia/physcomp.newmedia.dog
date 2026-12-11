@@ -4,7 +4,7 @@ date: 2026-12-11T12:46:00Z
 authors:
   - annyvibe
 image: /images/2026/annyvibe/Final/33c7da0e5baa45b37e507cf3.png
-bgimage: 33c7da0e5baa45b37e507cf3
+bgimage: 8d152dcfd601a3998b884d51.jpg
 showBgImage: true
 showComments: true
 heroStyle: background
