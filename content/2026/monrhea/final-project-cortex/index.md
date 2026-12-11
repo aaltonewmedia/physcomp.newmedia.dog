@@ -57,3 +57,245 @@ Through the process I have learned these foundational aspects;
        - Importing the model into Cura, the whole model needs to be yellow. That was the greenlight indication of achieving a good 3D print.
    - Laser Cutting was useful for the brim of the hat and designing edgy cuts into it in Adobe Illustrator and using Lightburn software to print.
    - The most challenging part was figuring out how I would open and close the hat to access the electronic board without the top falling off.
+
+NEO PIXEL SIDE STRIP ARDUINO CODE:
+
+```cpp
+#include <Wire.h> 
+#include <Adafruit_MSA301.h> 
+#include <Adafruit_Sensor.h> 
+#include <Adafruit_NeoPixel.h> 
+#ifdef __AVR__
+#include <avr/power.h> 
+#endif
+
+//--------
+
+#define LED_PIN 2
+#define LED_COUNT 120
+#define BRIGHTNESS 50
+
+Adafruit_NeoPixel strip(LED_COUNT, LED_PIN, NEO_GRB + NEO_KHZ800);
+
+Adafruit_MSA311 msa;
+
+float x = 0, y = 0 ,z = 0;
+float sX = 0, sY = 0, sZ = 0;
+int hatMode = 0;
+
+void setup() {
+
+  Serial.begin(115200);
+
+  delay(1000);
+  Serial.println("setup started");
+
+
+  Serial.begin(115200);
+  Serial1.begin(115200);
+
+  strip.begin();
+  strip.setBrightness(30);
+  strip.fill(strip.Color(255, 0, 0));
+  strip.show();
+  delay(1000);
+
+Wire.setSDA(4);
+Wire.setSCL(5);
+Wire.begin();
+
+Serial.println("VERSION: MSA 0x62 TEST");
+
+if (!msa.begin(0x62, &Wire)) {
+  Serial.println("Failed to find MSA301/311 chip at 0x62");
+  while (1) { delay(100); }
+}
+Serial.println("MSA311 Found!");
+
+  //---------------------------------------
+#if defined(__AVR_ATtiny85__) && (F_CPU == 16000000)
+  clock_prescale_set(clock_div_1);
+#endif
+
+  strip.begin();
+  strip.show();
+  strip.setBrightness(BRIGHTNESS);
+
+///PICO LED ----
+
+  pinMode(LED_BUILTIN, OUTPUT);
+ digitalWrite(LED_BUILTIN, HIGH); 
+ 
+}
+
+void loop() {
+  
+  msa.read();
+
+  x = msa.x;
+  y = msa.y;
+  z = msa.z;
+
+  sX = filter(x, 0.2, sX);
+  sY = filter(y, 0.2, sY);
+  sZ = filter(z, 0.2, sZ);
+
+  Serial.print(sX);
+  Serial.print(",");
+
+  Serial1.print(sX);
+  Serial1.print(",");
+
+  Serial.print(sY);
+  Serial.print(",");
+
+  Serial1.print(sY);
+  Serial1.print(",");
+
+  Serial.print(sZ);
+  Serial.print(",");
+
+  Serial1.println(sZ);
+
+  checkhatMode();
+  choosehatMode();
+
+  Serial.print(" mode:");
+  Serial.println(hatMode);
+
+  delay(20);
+}
+
+//Smoothing calculation.
+
+float filter(float rawValue, float w, float prevValue) {
+  float result = w * rawValue + (1.0 - w) * prevValue;
+  return result;
+}
+
+void checkhatMode() {
+
+  if (sX >= -235 && sX <= -135 &&
+      sY >= -1400 && sY <= -1000 &&
+      sZ >= -1950 && sZ <= -1500) {
+
+    // MODE 0: REST - NORMAL HAT POSITION
+    hatMode = 0;
+
+  } else if (sY < -1500) {
+
+    // MODE 1: TILT FORWARD
+    hatMode = 1;
+
+  } else if (sX > -35 && sX <= 500) {
+
+    // MODE 2: TILT RIGHT
+    hatMode = 2;
+
+  } else if (sX < -350 && sX >= -900) {
+
+    // MODE 3: TILT LEFT
+    hatMode = 3;
+
+  } else if (sX > 500 || sX < -900) {
+
+    // MODE 4: EXTREME LEFT/RIGHT
+    hatMode = 4;
+  }
+}
+
+void choosehatMode() {
+
+  switch (hatMode) {
+
+    case 0: { // REST MODE
+
+    strip.clear();
+
+    for (int i = 0; i < strip.numPixels(); i++) {
+
+    for (int j = 0; j < 11; j++) {
+      int pos = (i + j * (strip.numPixels() / 11)) % strip.numPixels();
+      strip.setPixelColor(pos, strip.Color(255, 215, 0));
+    }
+
+    strip.show();
+    delay(30);
+    strip.clear();
+  }
+
+  break;
+}
+
+
+    case 1: { // TILT FORWARD
+
+      int i = random(strip.numPixels());
+
+      strip.setPixelColor(i, strip.Color(253, 181, 21));
+      strip.show();
+
+      strip.setPixelColor(i, strip.Color(0, 0, 0));
+      strip.show();
+
+      break;
+    }
+
+    case 2: { // TILT RIGHT
+
+      for (int j = 0; j < 3; j++) {
+
+        int i = random(strip.numPixels());
+
+        if (random(100) < 30) {
+          if (random(100) < 75) {
+            strip.setPixelColor(i, strip.Color(255, 0, 0)); // Bright red
+          } else {
+            strip.setPixelColor(i, strip.Color(0, 90, 0)); // Dim green
+          }
+        } else {
+          strip.setPixelColor(i, strip.Color(0, 0, 0)); // Dark
+        }
+      }
+
+        strip.show();
+        break;
+    }
+
+    case 3: { // TILT LEFT
+
+      int i = random(strip.numPixels());
+
+      if (random(100) < 70) {
+        strip.setPixelColor(i, strip.Color(181, 21, 21)); // Red
+      } else {
+        strip.setPixelColor(i, strip.Color(253, 181, 21)); // California gold
+      }
+
+      strip.show();
+
+      strip.setPixelColor(i, strip.Color(0, 0, 0));
+
+      break;
+    }
+
+    case 4: { // EXTREME LEFT / RIGHT
+
+      strip.clear();
+
+      if (random(100) < 70) {
+        for (int i = 0; i < 20; i++) {
+          int pixel = random(strip.numPixels());
+          strip.setPixelColor(pixel, strip.Color(253, 181, 21));
+        }
+      }
+
+      strip.show();
+      break;
+    }
+  }
+
+}
+
+
+```
