@@ -49,17 +49,15 @@ The final hill revealed itself through the dissipating fog of confusion: 
 
 A lot of the brainstorming for this project was done on either pages of my sketchbook or the nearest piece of paper I could find near me when I didn’t have my sketchbook with me. 
 
-![](/images/2026/carolina/finalProject/c10159dd169e3c72c8bf7e19.jpg)
-
-/
-
 The project’s setup consists of a mattress wired to detect movement and a projector pointed in its direction. Due to the project naturally involving a lot of fabric, I first thought of working with conductive fabric and/or possibly conductive thread. Using the values produced by moving the existing bedsheets would be the ideal method of detection for the project and I aim to understand how it can be done in the next stages of development.
 
 At the start of this process the goals I had in mind for the visual and musical translations were:
 
 - To play around with the idea of being half-awake and the surreal feeling of falling in and out of sleep.
 - To explore ambient music as the genre of music that creates the perfect environment for me (and many others) to relax, and sometimes even fall asleep. 
-- To take into account the setting this would take place in, the bedroom, when creating the translations.  
+- To take into account the setting this would take place in, the bedroom, when creating the translations.
+
+![](/images/2026/carolina/finalProject/274821bf3b93dfb93bc8d423.jpg)
 
 ## Tools and Technology
 
@@ -73,10 +71,26 @@ Having worked with Processing for several years, I decided to challenge myself b
 For the physical detection of movement, which was handled through Arduino IDE before being transmitted to the other software, I planned a circuit using:
 
 - 4 Force-Sensitive Resistors
-- 1 Grid Eye Infrared Array Breakout AMG8833. 
+- 1 Grid Eye Infrared Array Breakout AMG8833.   
 
-![force-sensitive resistors.jpg](/images/2026/carolina/acf4599fa57563fc459bb4aa.jpg)
+![](/images/2026/carolina/finalProject/ac726ed33eeaca4f1a8c61a9.jpg)
 
-![temperature sensor.jpg](/images/2026/carolina/0df163cfa02ae187b46004f3.jpg)
+![](/images/2026/carolina/finalProject/99c0d5026c5e045f6cdf5ed4.jpg)
 
-I had to make sure the force-sensitive resistors would work as intended, so I did some initial tests. I found out they worked perfectly when nested between a fitted sheet and the mattress.
+I had to make sure the force-sensitive resistors would work as intended, so I did some initial tests. I found out they worked perfectly when nested between a fitted sheet and the mattress. The image below is of my first successful test with the force-sensitive resistors.  
+
+![](/images/2026/carolina/finalProject/6b62e7fecf0f41932f809842.jpg)
+
+The temperature sensor placement logic was later on changed, the temperature sensor working best when placed on the side wall and facing the center of the bed instead of the ceiling. The following images are of the setup for the final recording.
+
+![](/images/2026/carolina/finalProject/1852d384dfdee7d0c37bdbdd.jpg)
+
+![](/images/2026/carolina/finalProject/1dc3046728043dd3fd4a8f42.jpg)
+
+## The controller
+
+To facilitate my work with sound I modelled, 3D printed and built a controller to simulate the mattress I would use for the final demonstration video.
+
+This structure was made to fit the four force-sensitive resistors and included a potentiometer I used as a placeholder for the final temperature detection.   
+
+![](/images/2026/carolina/finalProject/c63bf6dfd0a8b2761943b099.jpg)
