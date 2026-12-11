@@ -9,11 +9,17 @@ showComments: true
 heroStyle: background
 draft: false
 ---
+### *Description*
+
 To most people, a hat is an accessory that complements their outfit, or serves a purpose when out and about. For example, providing warmth to the head. For me, specifically wide-brim hats, they have always been a statement in my personal style. This translated into being a core part of my artistic identity. Not only is it part of my performance outfit, it creates a safe space on stage and is the main artifact that equips the \[MONRHEA\] character. My project gives ‘life’ to the hat, upgrading it from a static hat into a ‘live’ presence of its own.
 
 The hat comes alive as a wearable electronic device that can control sound, visuals, and Light Emitting Diodes displayed on the hat. The crown of the hat is embedded with a custom made electronic circuit with a programmable micro-controller, a sensor that detects acceleration based on the movements of the head and a radio transmitter for wireless connection.
 
 In a performance setting, the hat becomes a co-performer. It adds a layer of sound through sound synthesis and triggering audio samples, modifying visuals on screen and creating variations of light on the LED strip, responding to data from the sensor.
+
+A deeper dive into the [creation process](https://app.notion.com/p/MONRHEA-s-Wearable-Hat-V5-40850833cf5e80f2bf55fb96d74c0c94) 
+
+### *Reflections*.
 
 Through the process I have learned these foundational aspects;
 
@@ -21,7 +27,6 @@ Through the process I have learned these foundational aspects;
    - From the Computational Art and Design course, we learnt the fundamentals of coding structures through the beginner friendly, web-based platform for coding visuals, p5.js which made it easier to understand C++ language for which Arduino IDE uses. This was essential for the Physical Computing course.
    - The foundational coding course also enabled reading and understanding what was happening in other people’s code. For example, in learning how to program for Adafruit’s Neo Pixel LED strip, I could read their example codes on Arduino IDE and documentation website.
 2. How to build an electronic circuit.
-   ![](/images/2026/monrhea/40a0187748af9b5ad15dddc0.jpeg)
    - My circuit had a microcontroller, the Raspberry Pico 2W, which acts as ‘the brain’, The \[CORTEX\], holding the programmable, logical part of the hat, processing the input (the sensor data) and controlling the output (the LEDs, sound and visuals).
    - The sensor, MSA 311 Accelerometer, the actual ‘Mechanical Turker’ was connected to the Pico 2W through Qwicc cables, reading X, Y and Z values of the head movement.
    - Addressable LEDs, like the NeoPixel Strip I used are LEDs with a built-in control chip that lets each one be set to a different color and brightness independently. And have three wirings, the positive, ground and data.
@@ -47,10 +52,7 @@ Through the process I have learned these foundational aspects;
      - I had a function &gt; choosehatMode: with if statements to define sensor data range within the XYZ axis and if the hat was in a specific range, it would switch through the modes set in another function &gt; choosehatMode.
 5. How to make the Physical Media - The Hat
    - Paper prototyping was very useful, learned from Interaction Design Course to quickly visualize ideas in the physical form. I used cardboards. Like fitting the paper on my head to measure the height of the crown with a carboard box inserted which would hold the board.  
-     ![](/images/2026/monrhea/35529329dcbecd035b9bbd30.jpeg)
-   
    - A mini version prototype emulating my current hat with the PlexiGlas material to test whether it would be possible to use the material and placement of the LEDs.  
-     ![](/images/2026/monrhea/21cc40c998c5b16d613be7c5.jpeg)
    - For the crown of the hat, I had to use 3D printing as I needed curves.
      - 3D modeling was the most challenging part, creating models on Rhino 8 that were ‘clean’ i.e.,
        - didn't have open polysurfaces and hard all curves closed.
