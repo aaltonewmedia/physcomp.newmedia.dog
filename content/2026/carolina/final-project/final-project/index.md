@@ -8,3 +8,75 @@ showComments: true
 heroStyle: background
 draft: false
 ---
+# The hills I had to hike through
+
+It is common to hear a creative say they are unable to sleep, restlessly tossing and turning, haunted by the thing they do best: the act of creating. I am no exception to this rule, and being in a position where creativity is at the root of my education makes it so I can’t escape it. It is safe to say, however, that to me sleeplessness is irrelevant if it serves as proof of my ability to imagine. 
+
+This project explores how the movement and temperature changes produced by restless sleeping can be translated to visual and musical outputs. This documentation is of the work as it was presented in class, but I will further explore and develop this work during the winter break and possibly even later on. The project presented is a prototype for the final exploration. I aim to re-record it in January with the development made in the meantime.
+
+## Hill 1: What project would fulfill me? How do I start it?
+
+Throughout the development of this project I lost many hours of sleep. Starting a free project in an academic context is unfamiliar to me, I am used to there being restrictions and, even when these aren’t strict, they are commonly the starting point of my work. Having to traverse this undiscovered route of freedom in the topics I am most proficient in, creative and physical computing, caused an unusual amount of fear of not creating something I’m proud of. Moreover, I now have a previously unthinkable amount of resources at my disposal. 
+
+These factors culminated in the first (and most difficult) hill I had to hike through: 
+
+> ***What project would fulfill me? How do I start it?***
+
+### Hill 2: If not that, what now?
+
+For quite some time my main fascination has been the way humans think, learn and communicate their thoughts and how the environment they inhabit changes these processes. So, during the summer, after being recommended a video essay about Divine Machinery, I found myself researching this topic in my free time. This aesthetic movement intersects perfectly with my interests, and would fit with a project related to physical and creative computing. I wrote my first Project Proposal with this topic in mind, but quickly changed my mind after deciding to save this topic for when I feel fully comfortable with my knowledge of the tools I now have at my disposal. 
+
+After working so much for a discarded concept, the second hill approached: 
+
+> ***If not that, what now?***
+
+I decided to develop the new concept by reflecting on which parts of the concept I had just set aside I wanted to work on the most. Knowing the topics of the classes this project was part of, I settled on two vague objectives to keep:
+
+1. Interaction translated to sound.
+2. Discomfort.
+
+### Hill 3: How do I make this work?
+
+It was in the restlessness, sleeplessness and overall agitation I found myself in that I came up with the foundation for this exploration. During a particularly active night, I couldn't help but wonder: “If I could externalise the melodies my mind composes while tossing and turning, would this music lull me to sleep, or would it continue to keep me awake?”. Working with this topic would allow me to follow both of the objectives I had set. 
+
+The final hill revealed itself through the dissipating fog of confusion: 
+
+> ***How do I make this work?***
+
+# Sensing and Translating
+
+## Brainstorming
+
+A lot of the brainstorming for this project was done on either pages of my sketchbook or the nearest piece of paper I could find near me when I didn’t have my sketchbook with me. 
+
+![](/images/2026/carolina/finalProject/c10159dd169e3c72c8bf7e19.jpg)
+
+/
+
+The project’s setup consists of a mattress wired to detect movement and a projector pointed in its direction. Due to the project naturally involving a lot of fabric, I first thought of working with conductive fabric and/or possibly conductive thread. Using the values produced by moving the existing bedsheets would be the ideal method of detection for the project and I aim to understand how it can be done in the next stages of development.
+
+At the start of this process the goals I had in mind for the visual and musical translations were:
+
+- To play around with the idea of being half-awake and the surreal feeling of falling in and out of sleep.
+- To explore ambient music as the genre of music that creates the perfect environment for me (and many others) to relax, and sometimes even fall asleep. 
+- To take into account the setting this would take place in, the bedroom, when creating the translations.  
+
+## Tools and Technology
+
+There were two main softwares I wanted to explore for the computational art part of the project:
+
+- PlugData — Used to create the music.
+- Touchdesigner — Used to create the visuals.
+
+Having worked with Processing for several years, I decided to challenge myself by exploring different software. Although I had not used PlugData in quite some time, I was still familiar with its environment. It also offered the advantage of being well suited to OSC communication, alongside a wide range of learning resources. My experience with TouchDesigner was much more limited, but recent enough for me to feel comfortable incorporating it into the project. Choosing to work with these relatively unfamiliar tools was also a deliberate effort to become more confident using them and expand the range of software I could apply in future projects.
+
+For the physical detection of movement, which was handled through Arduino IDE before being transmitted to the other software, I planned a circuit using:
+
+- 4 Force-Sensitive Resistors
+- 1 Grid Eye Infrared Array Breakout AMG8833. 
+
+![force-sensitive resistors.jpg](/images/2026/carolina/acf4599fa57563fc459bb4aa.jpg)
+
+![temperature sensor.jpg](/images/2026/carolina/0df163cfa02ae187b46004f3.jpg)
+
+I had to make sure the force-sensitive resistors would work as intended, so I did some initial tests. I found out they worked perfectly when nested between a fitted sheet and the mattress.
