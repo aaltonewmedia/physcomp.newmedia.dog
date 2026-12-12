@@ -10,9 +10,7 @@ showComments: true
 heroStyle: background
 draft: false
 ---
-![](/images/2026/carolina/finalProject/9871eb5c9763371a2e6d0526.jpg)
-
-![](/images/2026/carolina/finalProject/f8460fa4ce0bb5b0e486fff2.jpg)
+![](/images/2026/carolina/finalProject/228acef27c631da34f969a9c.png)
 
 ##   
 The hills I had to hike through
