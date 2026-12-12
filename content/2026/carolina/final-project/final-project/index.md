@@ -142,7 +142,8 @@ Here are some frames of the visuals used for the recoding ([LINK](https://drive.
 
 ![](/images/2026/carolina/finalProject/83e27915b45e79f5c90d1a98.png)
 
-#   
+##   
+  
 The final video
 
 ([LINK](https://drive.google.com/file/d/1v4JCkjz6c4XJpiTgUebSXQOd6r4UgD2N/view?usp=drive_link))
