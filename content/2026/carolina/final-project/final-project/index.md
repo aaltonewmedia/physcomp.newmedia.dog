@@ -94,3 +94,65 @@ To facilitate my work with sound I modelled, 3D printed and built a controller t
 This structure was made to fit the four force-sensitive resistors and included a potentiometer I used as a placeholder for the final temperature detection.   
 
 ![](/images/2026/carolina/finalProject/c63bf6dfd0a8b2761943b099.jpg)
+
+I ended up coding a Processing sketch that would aid with visualizing the various values changing and serve as a mid-point in the OSC communication. Ideally TouchDesigner would also be receiving the OSC information and using it for the visuals. Unfortunately, due to me only being able to record the demonstration video outside of campus, where my computer would not be able to run so many things at once, the projected visuals are a recorded video of the TouchDesigner project. This is how the final structure for communication between softwares looks like, versus what it will look like when I re-record it:  
+
+![](/images/2026/carolina/finalProject/8ecdc0d1b7e1a27a7f6b6b2d.png)
+
+Here are some frames taken from a video ([LINK](https://drive.google.com/file/d/1usBf940x3O3YGVmWZ9S-hDBDsjckGY4W/view?usp=drive_link)) of me using the controller to show what changes in value sound like in PlugData:
+
+![](/images/2026/carolina/finalProject/1d2ff9e7da387273b6cbceee.png)
+
+![](/images/2026/carolina/finalProject/ab0df41ee725fd63706e922d.png)
+
+## PlugData
+
+My biggest difficulty with this section of the project was using the time I had left efficiently while still maintaining my code structure organised. The first prototypes of the PlugData sketch were built entirely using the built-in functionalities of the software which, despite them being accessible, gave me a hard time when it came to organising them visually. Because I hadn’t used PlugData in a while, keeping the code from getting visually overwhelming was detrimental to me focusing on what really mattered: the music. The images below show my first PlugData sketches:
+
+![](/images/2026/carolina/finalProject/725a61cbcd88fcfc0423a238.jpg)
+
+While searching for libraries that could help me with this issue I found Automatonism ([LINK](https://www.automatonism.com/)). This library allowed me to explore what I wanted for the project (oscillators, step-sequencers, etc…) while maintaining my code as far away from visually confusing as I could.  
+
+![](/images/2026/carolina/finalProject/d5b66d30016d8ef4d5ea0cf2.jpg)
+
+## TouchDesigner
+
+As previously mentioned, the TouchDesigner visuals ultimately did not rely on OSC communication. As a result, I had to develop visuals that could remain coherent with the sound while operating independently of the values being read by the sensors and resistors. To reinforce the surreal, half-awake concept, I created a web-scraping system that randomly retrieved images from Wikimedia (using Python and BeautifulSoup4) and processed them through pixel-relocating objects and other visual effects. This approach was intended to reflect how, in the space between dreaming and waking, the brain can perceive concepts, images and sounds in a more abstract, fragmented and distorted way.  
+
+![](/images/2026/carolina/finalProject/547aae4ecd3aa72b93d84805.png)
+
+Here are some frames of the visuals used for the recoding ([LINK](https://drive.google.com/file/d/19Alqw5GMs9B9roac724lZ8AKH55B2Chq/view?usp=sharing)):  
+
+![](/images/2026/carolina/finalProject/901a8ce9bd527505fce62a77.png)
+
+![](/images/2026/carolina/finalProject/ba58e3f572b7f09f52dd98d3.png)
+
+![](/images/2026/carolina/finalProject/a301b54d803df5a15bd81235.png)
+
+![](/images/2026/carolina/finalProject/be146a7b6476bcb92550d53b.png)
+
+![](/images/2026/carolina/finalProject/e6f44ea03b9dd9c6e09e693e.png)
+
+![](/images/2026/carolina/finalProject/83e27915b45e79f5c90d1a98.png)
+
+# The final video
+
+([LINK](https://drive.google.com/file/d/1v4JCkjz6c4XJpiTgUebSXQOd6r4UgD2N/view?usp=drive_link))
+
+![](/images/2026/carolina/finalProject/c20c43fbd0c834b736daf0a3.png)
+
+![](/images/2026/carolina/finalProject/49916a019b0476ce3d50d4d4.png)
+
+![](/images/2026/carolina/finalProject/d67af069bce80abe916f67bf.png)
+
+![](/images/2026/carolina/finalProject/40655f4a30df58c3b1c7dc13.png)
+
+![](/images/2026/carolina/finalProject/364555cc67520b1361784ad7.png)
+
+![](/images/2026/carolina/finalProject/888b698e2e70f66a4e87cfb9.png)
+
+# Final thoughts
+
+Throughout this documentation, I have mentioned my intention to continue developing this project on several occasions. This does not mean I am unhappy with the results I have achieved, I feel quite the opposite. It comes from how motivated I am to take the project further, to give it a greater sense of structure and completeness. I value the time and effort it took to reach a conceptual direction I am genuinely proud of, and I believe the project has the potential to grow into something even greater. Furthermore, the challenges I faced along the way have helped me realise that I am capable of much more than I initially thought when I started these classes.  
+
+> I am still surrounded by unfamiliarity in every possible direction, but the fog is slowly losing density. I found a lot of relief in understanding I am capable of creating despite not being given any hints on what I’m meant to create.
