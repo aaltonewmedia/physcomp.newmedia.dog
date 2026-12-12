@@ -104,7 +104,7 @@ I ended up coding a Processing sketch that would aid with visualizing the variou
 
 ![](/images/2026/carolina/finalProject/8ecdc0d1b7e1a27a7f6b6b2d.png)
 
-Here are some frames taken from a video ([LINK](https://drive.google.com/file/d/1usBf940x3O3YGVmWZ9S-hDBDsjckGY4W/view?usp=drive_link)) of me using the controller to show what changes in value sound like in PlugData:
+Here are some frames taken from a video ([LINK](https://drive.google.com/file/d/1ioEXRj08vTwUOpzo_ZtJRPbvjX9ERukb/view?usp=drive_link)) of me using the controller to show what changes in value sound like in PlugData:
 
 ![](/images/2026/carolina/finalProject/1d2ff9e7da387273b6cbceee.png)
 
@@ -126,7 +126,7 @@ As previously mentioned, the TouchDesigner visuals ultimately did not rely on OS
 
 ![](/images/2026/carolina/finalProject/547aae4ecd3aa72b93d84805.png)
 
-Here are some frames of the visuals used for the recoding ([LINK](https://drive.google.com/file/d/19Alqw5GMs9B9roac724lZ8AKH55B2Chq/view?usp=sharing)):  
+Here are some frames of the visuals used for the recoding ([LINK](https://drive.google.com/file/d/1vnkPNvpRiVh83M-9GmBURhqMCpzsMB3T/view?usp=drive_link)):  
 
 ![](/images/2026/carolina/finalProject/901a8ce9bd527505fce62a77.png)
 
@@ -144,7 +144,7 @@ Here are some frames of the visuals used for the recoding ([LINK](https://drive.
   
 The final video
 
-([LINK](https://drive.google.com/file/d/1v4JCkjz6c4XJpiTgUebSXQOd6r4UgD2N/view?usp=drive_link))
+([LINK](https://drive.google.com/file/d/1KoDLs-7lMTUlS3lzeoO36mLTJMFCOW0j/view?usp=sharing))
 
 ![](/images/2026/carolina/finalProject/c20c43fbd0c834b736daf0a3.png)
 
