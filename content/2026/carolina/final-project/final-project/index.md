@@ -12,7 +12,7 @@ draft: false
 ---
 ![](/images/2026/carolina/finalProject/228acef27c631da34f969a9c.png)
 
-##   
+##    
 The hills I had to hike through 
 
 It is common to hear a creative say they are unable to sleep, restlessly tossing and turning, haunted by the thing they do best: the act of creating. I am no exception to this rule, and being in a position where creativity is at the root of my education makes it so I can’t escape it. It is safe to say, however, that to me sleeplessness is irrelevant if it serves as proof of my ability to imagine. 
