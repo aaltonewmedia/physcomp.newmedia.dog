@@ -3,6 +3,8 @@ title: "Final Project: \"It came to me in a dream\""
 date: 2026-12-10T15:09:00Z
 authors:
   - Carolina Cardoso
+image: /images/2026/carolina/finalProject/c20c43fbd0c834b736daf0a3.png
+bgimage: "![](/images/2026/carolina/finalProject/901a8ce9bd527505fce62a77.png)"
 showBgImage: true
 showComments: true
 heroStyle: background
