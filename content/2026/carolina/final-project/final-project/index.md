@@ -10,15 +10,15 @@ showComments: true
 heroStyle: background
 draft: false
 ---
-# The hills I had to hike through
+## The hills I had to hike through
 
 It is common to hear a creative say they are unable to sleep, restlessly tossing and turning, haunted by the thing they do best: the act of creating. I am no exception to this rule, and being in a position where creativity is at the root of my education makes it so I can’t escape it. It is safe to say, however, that to me sleeplessness is irrelevant if it serves as proof of my ability to imagine. 
 
 This project explores how the movement and temperature changes produced by restless sleeping can be translated to visual and musical outputs. This documentation is of the work as it was presented in class, but I will further explore and develop this work during the winter break and possibly even later on. The project presented is a prototype for the final exploration. I aim to re-record it in January with the development made in the meantime.
 
-## Hill 1: What project would fulfill me? How do I start it?
+### Hill 1: What project would fulfill me? How do I start it?
 
-Throughout the development of this project I lost many hours of sleep. Starting a free project in an academic context is unfamiliar to me, I am used to there being restrictions and, even when these aren’t strict, they are commonly the starting point of my work. Having to traverse this undiscovered route of freedom in the topics I am most proficient in, creative and physical computing, caused an unusual amount of fear of not creating something I’m proud of. Moreover, I now have a previously unthinkable amount of resources at my disposal. 
+### Throughout the development of this project I lost many hours of sleep. Starting a free project in an academic context is unfamiliar to me, I am used to there being restrictions and, even when these aren’t strict, they are commonly the starting point of my work. Having to traverse this undiscovered route of freedom in the topics I am most proficient in, creative and physical computing, caused an unusual amount of fear of not creating something I’m proud of. Moreover, I now have a previously unthinkable amount of resources at my disposal. 
 
 These factors culminated in the first (and most difficult) hill I had to hike through: 
 
@@ -45,9 +45,9 @@ The final hill revealed itself through the dissipating fog of confusion: 
 
 > ***How do I make this work?***
 
-# Sensing and Translating
+## Sensing and Translating
 
-## Brainstorming
+### Brainstorming
 
 A lot of the brainstorming for this project was done on either pages of my sketchbook or the nearest piece of paper I could find near me when I didn’t have my sketchbook with me. 
 
@@ -61,7 +61,7 @@ At the start of this process the goals I had in mind for the visual and musical 
 
 ![](/images/2026/carolina/finalProject/274821bf3b93dfb93bc8d423.jpg)
 
-## Tools and Technology
+### Tools and Technology
 
 There were two main softwares I wanted to explore for the computational art part of the project:
 
@@ -73,7 +73,7 @@ Having worked with Processing for several years, I decided to challenge myself b
 For the physical detection of movement, which was handled through Arduino IDE before being transmitted to the other software, I planned a circuit using:
 
 - 4 Force-Sensitive Resistors
-- 1 Grid Eye Infrared Array Breakout AMG8833.   
+- 1 Grid Eye Infrared Array Breakout AMG8833.
 
 ![](/images/2026/carolina/finalProject/ac726ed33eeaca4f1a8c61a9.jpg)
 
@@ -89,7 +89,7 @@ The temperature sensor placement logic was later on changed, the temperature sen
 
 ![](/images/2026/carolina/finalProject/1dc3046728043dd3fd4a8f42.jpg)
 
-## The controller
+### The controller
 
 To facilitate my work with sound I modelled, 3D printed and built a controller to simulate the mattress I would use for the final demonstration video.
 
@@ -107,7 +107,7 @@ Here are some frames taken from a video ([LINK](https://drive.google.com/file/d/
 
 ![](/images/2026/carolina/finalProject/ab0df41ee725fd63706e922d.png)
 
-## PlugData
+### PlugData
 
 My biggest difficulty with this section of the project was using the time I had left efficiently while still maintaining my code structure organised. The first prototypes of the PlugData sketch were built entirely using the built-in functionalities of the software which, despite them being accessible, gave me a hard time when it came to organising them visually. Because I hadn’t used PlugData in a while, keeping the code from getting visually overwhelming was detrimental to me focusing on what really mattered: the music. The images below show my first PlugData sketches:
 
@@ -117,7 +117,7 @@ While searching for libraries that could help me with this issue I found Automat
 
 ![](/images/2026/carolina/finalProject/d5b66d30016d8ef4d5ea0cf2.jpg)
 
-## TouchDesigner
+### TouchDesigner
 
 As previously mentioned, the TouchDesigner visuals ultimately did not rely on OSC communication. As a result, I had to develop visuals that could remain coherent with the sound while operating independently of the values being read by the sensors and resistors. To reinforce the surreal, half-awake concept, I created a web-scraping system that randomly retrieved images from Wikimedia (using Python and BeautifulSoup4) and processed them through pixel-relocating objects and other visual effects. This approach was intended to reflect how, in the space between dreaming and waking, the brain can perceive concepts, images and sounds in a more abstract, fragmented and distorted way.  
 
@@ -153,7 +153,7 @@ Here are some frames of the visuals used for the recoding ([LINK](https://drive.
 
 ![](/images/2026/carolina/finalProject/888b698e2e70f66a4e87cfb9.png)
 
-# Final thoughts
+## Final thoughts
 
 Throughout this documentation, I have mentioned my intention to continue developing this project on several occasions. This does not mean I am unhappy with the results I have achieved, I feel quite the opposite. It comes from how motivated I am to take the project further, to give it a greater sense of structure and completeness. I value the time and effort it took to reach a conceptual direction I am genuinely proud of, and I believe the project has the potential to grow into something even greater. Furthermore, the challenges I faced along the way have helped me realise that I am capable of much more than I initially thought when I started these classes.  
 
