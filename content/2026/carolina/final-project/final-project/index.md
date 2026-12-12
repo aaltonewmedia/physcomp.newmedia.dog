@@ -23,7 +23,7 @@ This project explores how the movement and temperature changes produced by restl
 
 ### Hill 1: What project would fulfill me? How do I start it?
 
-### Throughout the development of this project I lost many hours of sleep. Starting a free project in an academic context is unfamiliar to me, I am used to there being restrictions and, even when these aren’t strict, they are commonly the starting point of my work. Having to traverse this undiscovered route of freedom in the topics I am most proficient in, creative and physical computing, caused an unusual amount of fear of not creating something I’m proud of. Moreover, I now have a previously unthinkable amount of resources at my disposal. 
+Throughout the development of this project I lost many hours of sleep. Starting a free project in an academic context is unfamiliar to me, I am used to there being restrictions and, even when these aren’t strict, they are commonly the starting point of my work. Having to traverse this undiscovered route of freedom in the topics I am most proficient in, creative and physical computing, caused an unusual amount of fear of not creating something I’m proud of. Moreover, I now have a previously unthinkable amount of resources at my disposal. 
 
 These factors culminated in the first (and most difficult) hill I had to hike through: 
 
