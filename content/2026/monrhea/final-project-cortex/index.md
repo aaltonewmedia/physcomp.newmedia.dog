@@ -9,19 +9,51 @@ showComments: true
 heroStyle: background
 draft: false
 ---
-### *Description*
+## Description
+
+*A wearable electronic Hat*
 
 To most people, a hat is an accessory that complements their outfit, or serves a purpose when out and about. For example, providing warmth to the head. For me, specifically wide-brim hats, they have always been a statement in my personal style. This translated into being a core part of my artistic identity. Not only is it part of my performance outfit, it creates a safe space on stage and is the main artifact that equips the performance character. My project gives ‘life’ to the hat, upgrading it from a static hat into a ‘live’ presence of its own.
 
 The hat comes alive as a wearable electronic device that can control sound, visuals, and Light Emitting Diodes displayed on the hat. The crown of the hat is embedded with a custom made electronic circuit with a programmable micro-controller, a sensor that detects acceleration based on the movements of the head and a radio transmitter for wireless connection.
 
-In a performance setting, the hat becomes a co-performer. It adds a layer of sound through sound synthesis and triggering audio samples, modifying visuals on screen and creating variations of light on the LED strip, responding to data from the sensor.
+In a performance setting, the hat becomes a co-performer. 
 
-A deeper dive into the [creation process](https://app.notion.com/p/MONRHEA-s-Wearable-Hat-V5-40850833cf5e80f2bf55fb96d74c0c94) 
+Within this project, the hat was explored through both Computational Art and Design and Physical Computing. For the Computational Art and Design part, the hat was mainly focused on p5.js visuals and sound, using the accelerometer data from the movement of the head to trigger external audio samples and sound from the p5.js sound library, such as noise and oscillators. This allowed the hat to act as a sound synthesizer and visual controller in the web browser. For the Physical Computing part, the focus shifted more toward how the wearable electronic controller could affect the behavior of the LED lights. The accelerometer detected different head positions similar to the set up from Computational Art and Design to control how the LEDs responded, making the hat a controller for sound and visuals, and also a physical media that produces its own live light behavior during performance.
 
-In three parts; the electronic box, the physical hat and the code. 
+*The technical process for physical computing is below (after the reflection notes) or read through my [notion documentation page](https://app.notion.com/p/MONRHEA-s-Wearable-Electronic-Hat-V5-40850833cf5e80f2bf55fb96d74c0c94) which includes the Computational Art and Design set up and all the 'raw' notes that I captured through the journey in the miscellaneous notes page.*  
 
-# **1. The Electronics Box.**
+[*Computational Art Live Demonstration Video*](https://youtu.be/VBETC1ErV-Q)
+
+*Physical Computing Live Demonstration Video*
+
+## Reflection Notes
+
+Through the process I have learned foundational aspects in coding, electronic circuits, physical media, and debugging. From the Computational Art and Design course, we learnt the fundamentals of coding structures through the beginner friendly, web-based platform for coding visuals, p5.js. This made it easier to understand C++ language, which Arduino IDE uses, and this was essential for the Physical Computing course. I learned how to transfer knowledge of coding from one language to another, especially through variables, functions, if statements, switch commands, and reading sensor data. The foundational coding course also enabled reading and understanding what was happening in other people’s code. For example, in learning how to program for Adafruit’s NeoPixel LED strip, I could read their example codes on Arduino IDE and documentation website.
+
+I also learned how to build an electronic circuit. My circuit had a microcontroller, the Raspberry Pico 2W, which acts as “the brain”, The \[CORTEX\], holding the programmable, logical part of the hat, processing the input, which was the sensor data, and controlling the output, which was the LEDs, sound and visuals. The sensor, MSA 311 Accelerometer, the actual “Mechanical Turker”, was connected to the Pico 2W through Qwicc cables, reading X, Y and Z values of the head movement. This helped me understand how the accelerometer detected different head positions, and how this data could be used to control different modes.
+
+Through using the NeoPixel LED strip, I learned that addressable LEDs are LEDs with a built-in control chip that lets each one be set to a different color and brightness independently. They have three wirings, the positive, ground and data. For the Physical Computing part, the focus was more on how the wearable electronic controller could affect the behavior of the LED lights. The LEDs and visuals code was similar, because both used the sensor data ranges to decide what should happen. I had a function with if statements to define sensor data range within the XYZ axis, and if the hat was in a specific range, it would switch through the modes set in another function.
+
+I also learned about wireless communication through the XBee Radios, with the transmitter on the board to enable wireless communication through Web Serial Connection from the Pico 2W in the hat to p5.js on the Chrome Browser on my laptop. The pros of the XBee in relation to a performance setting is that free movement is important, especially considering spaces with a lot of people with various wireless devices in the room. It has a very long range of about 100m and doesn’t compete with Wi-Fi, Bluetooth and other frequencies, and is also reliable according to an experienced user of the device.
+
+Powering the circuit without wired cable connection from the laptop needed a Power Bank, similar to the one used to charge phones. The microcontroller does not need a lot of power but the LEDs do. I chose to go with the 10,000 mAh power bank, which can last for at the least, 2–4 hours depending on the programming of the light brightness and how many LEDs are powered continuously. For the energy flow, the board has a custom Aalto Infra Arts USB power sink, that lets you define the exact voltage you would like. In my case, 5V is the needed voltage for the LED strip from the power bank. I also learned that all grounds connect to the power sink ground and all positives connect to the power sink’s positives.
+
+For the physical media, paper prototyping was very useful, learned from Interaction Design Course, to quickly visualize ideas in the physical form. I used cardboards, like fitting the paper on my head to measure the height of the crown with a cardboard box inserted which would hold the board. I also made a mini version prototype emulating my current hat with the PlexiGlas material to test whether it would be possible to use the material and placement of the LEDs. For the crown of the hat, I had to use 3D printing as I needed curves. 3D modeling was the most challenging part, creating models on Rhino 8 that were “clean”, didn’t have open polysurfaces and had all curves closed. Laser cutting was useful for the brim of the hat and designing edgy cuts into it in Adobe Illustrator and using Lightburn software to print. The most challenging part was figuring out how I would open and close the hat to access the electronic board without the top falling off.
+
+Debugging was also a big part of the learning process. My electronic board worked, the lights lit up, but there was an issue with the sensor connection. It did connect one time or another, but there were issues with it. For example, connecting the blue and yellow cables to the XBee was wrong. A way to debug is loading sensor reading code only to see if it works; if it does, check on the next thing that could be the issue. Also, my soldering was not as strong and needed to reinforce them. This process helped me understand that the circuit, code, sensor, LEDs, and physical structure all need to work together for the hat to function as a wearable electronic controller.
+
+> Statement of AI use. 
+>
+> I used AI as a learning assistant to help me understand mapping values, explore code for LED behavior, clarify the connections between the devices, and organise my own reflection notes while keeping the project decisions and implementation my own
+
+---
+
+*Physical Computing was in three parts; making the electronic board, the physical hat and the code.*
+
+# **1. The Electronics Board.**
+
+The board that lives in the crown of the hat making it an electronic device.
 
 ## **Components** 
 
@@ -167,6 +199,10 @@ Use Styrofoam, cut using hot wire to add space between the two slabs to create a
 The effect.
 
 ![Diffused slab.jpeg](/images/2026/monrhea/5df6eb8fcf6cd467f05974d5.jpeg)
+
+The electronic board inside the hat. 
+
+![BOARD IN THE CROWN.jpeg](/images/2026/monrhea/2ab09565ea767798e04cabef.jpeg)
 
 # 3. The Code. 
 
@@ -425,51 +461,5 @@ void choosehatMode() {
 
 }
 
-
-```
-
-### *Reflections*.
-
-Through the process I have learned these foundational aspects;
-
-1. How to transfer knowledge of coding from one language to another.
-   - From the Computational Art and Design course, we learnt the fundamentals of coding structures through the beginner friendly, web-based platform for coding visuals, p5.js which made it easier to understand C++ language for which Arduino IDE uses. This was essential for the Physical Computing course.
-   - The foundational coding course also enabled reading and understanding what was happening in other people’s code. For example, in learning how to program for Adafruit’s Neo Pixel LED strip, I could read their example codes on Arduino IDE and documentation website.
-2. How to build an electronic circuit.
-   - My circuit had a microcontroller, the Raspberry Pico 2W, which acts as ‘the brain’, The \[CORTEX\], holding the programmable, logical part of the hat, processing the input (the sensor data) and controlling the output (the LEDs, sound and visuals).
-   - The sensor, MSA 311 Accelerometer, the actual ‘Mechanical Turker’ was connected to the Pico 2W through Qwicc cables, reading X, Y and Z values of the head movement.
-   - Addressable LEDs, like the NeoPixel Strip I used are LEDs with a built-in control chip that lets each one be set to a different color and brightness independently. And have three wirings, the positive, ground and data.
-   - It also had the Xbee Radios with the [transmitter](https://www.sparkfun.com/sparkfun-digi-xbeer-explorer-regulated.html#content-documentation) on the board to enable wireless communication through Web Serial Connection from the Pico 2W in the hat to p5.js on the Chrome Browser on my laptop.
-     - Pros of the Xbee in relation to a performance setting which I free movement is important and considering spaces with a lot of people with various wireless devices in the room. It has a very long range of about 100m and doesn’t compete with Wi-Fi, Bluetooth and other frequencies, and is also reliable according to an experienced user of the device.
-   - Powering the circuit without wired cabled connection from the laptop needed a Power Bank, similar to the one used to charge phones. The microcontroller does not need a lot of power but the LEDs do. I chose to go with the 10,000 mAh power bank which can last for at the least, 2 - 4 hours depending on the programming of the light brightness and how many LEDs are powered continuously.
-   - For the energy flow, the board has a custom Aalto Infra Arts USB power sink, that lets you define the exact voltage you would like. In my case 5V is the needed Voltage for the LED strip from the power bank.
-   - Using solid wire to solder to connect the pins and components together to make a complete circuit!
-   - All grounds connect to the power sink ground and all positives connect to the power sink’s positives.
-3. Core aspects of code
-   - You need all libraries in the beginning lines of the code, in my case, I had...
-     - #include &lt;Wire.h&gt; // I²C communication between the Pico and sensors, Xbee.
-   
-      #include &lt;Adafruit\_MSA301.h&gt; // Movement detection  
-      #include &lt;Adafruit\_Sensor.h&gt; // Sensor data handling  
-      #include &lt;Adafruit\_NeoPixel.h&gt; // LED control
-   - Defining global variables
-   - Then initializing Serial connection, printing the values, which was also needed for Visual Studio p5.js project to receive data through the Xbee receiver and print the sensor data and use this for visuals.
-   - Reading sensor data in Arduino ADE and using the serial plotter to see the readings. From this you can see the range of the sensor which was -2000 to 2000.
-     - From this I could define my desired x, y and z ranges through, if statements.
-     - to be able to trigger different functions set as modes using switch commands, based on the desired head movements
-4. How the code worked to modify LEDs, Visuals and Sound.
-   - The LEDs and Visuals code was similar.
-     - I had a function &gt; choosehatMode: with if statements to define sensor data range within the XYZ axis and if the hat was in a specific range, it would switch through the modes set in another function &gt; choosehatMode.
-5. How to make the Physical Media - The Hat
-   - Paper prototyping was very useful, learned from Interaction Design Course to quickly visualize ideas in the physical form. I used cardboards. Like fitting the paper on my head to measure the height of the crown with a carboard box inserted which would hold the board.  
-   - A mini version prototype emulating my current hat with the PlexiGlas material to test whether it would be possible to use the material and placement of the LEDs.  
-   - For the crown of the hat, I had to use 3D printing as I needed curves.
-     - 3D modeling was the most challenging part, creating models on Rhino 8 that were ‘clean’ i.e.,
-       - didn't have open polysurfaces and hard all curves closed.
-       - Importing the model into Cura, the whole model needs to be yellow. That was the greenlight indication of achieving a good 3D print.
-   - Laser Cutting was useful for the brim of the hat and designing edgy cuts into it in Adobe Illustrator and using Lightburn software to print.
-   - The most challenging part was figuring out how I would open and close the hat to access the electronic board without the top falling off.
-
-```cpp
 
 ```
