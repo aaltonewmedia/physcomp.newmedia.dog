@@ -25,7 +25,11 @@ Within this project, the hat was explored through both Computational Art and Des
 
 [*Computational Art Live Demonstration Video*](https://youtu.be/VBETC1ErV-Q)
 
-*Physical Computing Live Demonstration Video*
+![MAUREEN NGURE - THE \[CORTEXT\]_V1.png](/images/2026/monrhea/5eafc00fd678ed22d5a81e56.png)
+
+[*Physical Computing Live Demonstration Video*](https://youtu.be/DSvwVzXuxr0)
+
+![Screenshot 2026-12-14 111658.png](/images/2026/monrhea/621071c45d1c6d3492fc97d0.png)
 
 ## Reflection Notes
 
@@ -55,7 +59,7 @@ Debugging was also a big part of the learning process. My electronic board worke
 
 The board that lives in the crown of the hat making it an electronic device.
 
-## **Components** 
+## **Components**
 
 1. Raspberry Pi Pico 2 W (Microcontroller)
 2. SparkFun XBee Radio Module (Transmitter)
@@ -73,7 +77,7 @@ The board that lives in the crown of the hat making it an electronic device.
 3. Qwicc Cable to connect the MSA accelerometer sensor (Blue (SDA), Yellow (SCL), Red, Black)
 4. LED strip connection (Ground/Middle, Data cable, Positive/Red)
 5. SparkFun XBee Explorer Regulated
-6. Solid wires 
+6. Solid wires
 
 ![Screenshot 2026-12-13 231237.png](/images/2026/monrhea/daeef8a4aafb70d00d1993f7.png)
 
@@ -94,12 +98,12 @@ The board that lives in the crown of the hat making it an electronic device.
 
 ![Qwicc Connection.png](/images/2026/monrhea/f1f52a26f60ad9ef78fbc858.png)
 
-2. **Xbee Module (the transmitter) connection from Pico 2W to Sparkfun Explorer Regulated board.** 
+2. **Xbee Module (the transmitter) connection from Pico 2W to Sparkfun Explorer Regulated board.**
 
 - UART0 TX Physical Pin 1 (Pico 2W) to RXI/D14 (Xbee)
 - UART0 RX Physical Pin 2 (Pico 2W) to TX0/D13 (Xbee)
 - GND to Ground bus
-- VIN to Positive bus (5V) 
+- VIN to Positive bus (5V)
 
 ![Xbee Connection. v2.png](/images/2026/monrhea/db547567dbdd007874f56183.png)
 
@@ -111,7 +115,7 @@ The board that lives in the crown of the hat making it an electronic device.
 
 ![Resistor and LED.png](/images/2026/monrhea/72f5c10737788439a90f7da2.png)
 
-5. **Completing the circuit.** 
+5. **Completing the circuit.**
 
 - The USB power management board has the positive and ground where all wires from the other components are connected to. It is set to deliver dedicated 5V. And is powered by the power bank connected via a USB C to a USB C cable.
 - The LED **through a 470 Ω resistor**, the Pico 2W **VSYS pin 39**, and the XBee Explorer **VIN** are all connected to the positive soldered bus.
@@ -125,7 +129,7 @@ The board that lives in the crown of the hat making it an electronic device.
 
 ### **The Crown:**
 
-1. 3D Modeling on Rhino 8. 
+1. 3D Modeling on Rhino 8.
 
 - Steps
   - New File.
@@ -154,13 +158,13 @@ The board that lives in the crown of the hat making it an electronic device.
     - Click blue button on the bottom right for slicing.
       - Check time and amount of grams.
       - Preview the simulator from the side bar. Check colors for hints.
-      - All yellow means good to go. 
+      - All yellow means good to go.
 
 ![With space in the middle of the wires.png](/images/2026/monrhea/dc1531efbf3b70d116ac1343.png)
 
 ### **The Brim.**
 
-1. Designing a vector file for laser cutting acrylic using Adobe Illustrator. 
+1. Designing a vector file for laser cutting acrylic using Adobe Illustrator.
 
 - Creating vector paths from an image.
   - Drag and drop or ‘Place” image in the artboard.
@@ -204,23 +208,23 @@ The electronic board inside the hat.
 
 ![BOARD IN THE CROWN.jpeg](/images/2026/monrhea/2ab09565ea767798e04cabef.jpeg)
 
-# 3. The Code. 
+# 3. The Code.
 
 Main two fuctions in the code is;
 
-1. One to check the hat mode. From the sensor readings, using if statements for different hat modes. 
+1. One to check the hat mode. From the sensor readings, using if statements for different hat modes.
 
-- Table visualization. 
-  
+- Table visualization.
+
 | Mode | Movement | Sensor condition |
-  | ----- | ------------ | ------------------------------ |
+| ----- | ------------ | ------------------------------ |
 | **0** | REST | X, Y and Z within rest ranges |
 | **1** | TILT FORWARD | Y below -1500 |
 | **2** | TILT RIGHT | X above -35 and up to 500 |
 | **3** | TILT LEFT | X below -350 and at least -900 |
 | **4** | EXTREME | X above 500 or below -900 |
-  
-2. The other to choose the hat mode. Noted in code. 
+
+2. The other to choose the hat mode. Noted in code.
 
 NEO PIXEL SIDE STRIP ARDUINO CODE:
 
