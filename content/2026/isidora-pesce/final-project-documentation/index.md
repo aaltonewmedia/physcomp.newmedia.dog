@@ -26,7 +26,7 @@ The force sensor (FSR) at the beginning was reading the values backwards, and de
 
 The PIR sensor was pretty straight forward to set and very interesting to work with as I was very excited but intimidated by it. Now that I know that it was much simpler to get readings from it, I will definitely use it more in the future.
 
-![](/images/2026/isidora-pesce/Final%20Project/cfc1bd4aa57e1f0b7c5d1d3d.jpeg)
+![](/images/2026/isidora-pesce/final-project/cfc1bd4aa57e1f0b7c5d1d3d.jpeg)
 
 # Communication:
 
@@ -443,13 +443,13 @@ As I continued to try different versions and reading through forums with people 
 
 -The PNG had to be exactly 240px, which is the resolution of the screen.  
 
-![](/images/2026/isidora-pesce/Final%20Project/d1b65c4d02b48c7f5cbae7f6.jpeg)
+![](/images/2026/isidora-pesce/final-project/d1b65c4d02b48c7f5cbae7f6.jpeg)
 
 Once the image was displayed on the screen, I drew some pictures for the design of the mobile device. I started with the character, which has a simple idle animation. To achieve this, I just uploaded both pictures, added both of them to the folder, declared them in the code and inside the loop stated that they were going to appear for half a second each with a delay, which gave it the feel of it being an animation, without having to complicate things with a GIF file.
 
-![](/images/2026/isidora-pesce/Final%20Project/e73bb8691564dd3a8f6078f2.jpg)
+![](/images/2026/isidora-pesce/final-project/e73bb8691564dd3a8f6078f2.jpg)
 
-![](/images/2026/isidora-pesce/Final%20Project/240fb27b32ce495b7291c00f.jpg)
+![](/images/2026/isidora-pesce/final-project/240fb27b32ce495b7291c00f.jpg)
 
 (Each png can be transformed into a header file through this website: [https://notisrac.github.io/FileToCArray/. Once you upload a picture you need to check treat as binary and then convert](https://notisrac.github.io/FileToCArray/))  
 
@@ -457,7 +457,7 @@ Once the image was displayed on the screen, I drew some pictures for the design 
 
 That went by pretty smoothly, but then I was faced with another issue. Because the stat screen of the device had “energy bars” that showed how much anxiety, hunger or loneliness the virtual pet had, I initially thought of making different PNG files which would show different amounts of the bars filled up. But it wasn’t until I made the 30 images, that I realized that I couldn’t put two PNGs at the same time on the screen, because the pixels couldn’t be taken by different values, which meant that I had to figure out another way of plotting the life bar.
 
-![](/images/2026/isidora-pesce/Final%20Project/07d25e25e722e944d67f4dd8.jpeg)
+![](/images/2026/isidora-pesce/final-project/07d25e25e722e944d67f4dd8.jpeg)
 
 (trying to make the shape fit properly)  
 
@@ -484,13 +484,13 @@ While working on the code I also started working on the 3D model of the mobile d
 
 I made a simple heart shape, repeated it and shrank it to place it on top of the main heart, and added some wings to the smaller heart as a detail. I tried making these wings by myself initially, but as it got a bit complicated, I looked for a free model online on [https://cults3d.com/en](https://cults3d.com/en). After putting all the pieces together, I hallowed the heart and sliced it in half. Once it was cut, I added some hinges and circles for magnets on the front, that way it would close more easily.
 
-![](/images/2026/isidora-pesce/Final%20Project/86bea4b0c7dfe2bcb1965d65.jpg)
+![](/images/2026/isidora-pesce/final-project/86bea4b0c7dfe2bcb1965d65.jpg)
 
 ## Printing process:
 
 I ended up printing it three times in total; once in a smaller scale to see if the model seemed okay in terms of structural integrity, a second time as (what I thought to be) the final version, which ended up being to small and short for the circuit to fit in, and lastly a third time, which allowed me to fit the circuit, fix the hinges and add some structure to the inside of the print to fit the button better.
 
-![](/images/2026/isidora-pesce/Final%20Project/3b9aaaf0c487b440616993f5.jpeg)
+![](/images/2026/isidora-pesce/final-project/3b9aaaf0c487b440616993f5.jpeg)
 
 ## Pulse sensor:
 
@@ -504,7 +504,7 @@ The first thing I had to solder was the screen to the button and buzzer. Because
 
 After soldering that, I knew that at some point I had to solder the sender circuit together, so I could install all the components on the necklace itself, but because my project idea was a bit ambitious, I didn’t have enough time to do a proper job with actual planning of how it would be best to tackle this, which of course led to some problems.
 
-![](/images/2026/isidora-pesce/Final%20Project/27a8f277bc2a46176e318c97.jpeg)
+![](/images/2026/isidora-pesce/final-project/27a8f277bc2a46176e318c97.jpeg)
 
 ## Last moments before the presentation:
 
@@ -514,7 +514,7 @@ I first came to the realization that the case was too small, so I had to redesig
 
 After realizing that half of my project wasn’t working anymore, I decided to go ahead and detach everything I just soldered and test each component one by one. By doing this I realized that all the sensors were working properly except for the pulse sensor. Sadly, there wasn’t much I could do about it, so I decided that instead of risking ruining more components, I would just make the necklace with more time after the course was over.
 
-![](/images/2026/isidora-pesce/Final%20Project/1ab4e40f2584fdc96875c6bb.jpeg)
+![](/images/2026/isidora-pesce/final-project/1ab4e40f2584fdc96875c6bb.jpeg)
 
 ##   
 One week after:
@@ -523,7 +523,7 @@ After presenting our projects, I worked a bit more to see if I would be able to 
 
 I started by planning more the steps of how to get the soldering to be less prone to fail, I drew a simple (and not very good) diagram of the connections for the sender circuit so I’ll know what to solder before doing it, and I also prepared some extra steps to make the soldering job cleaner.
 
-![](/images/2026/isidora-pesce/Final%20Project/fcf68de186c00c6d07a29221.jpeg)
+![](/images/2026/isidora-pesce/final-project/fcf68de186c00c6d07a29221.jpeg)
 
 I started by soldering the PIR sensor and it worked perfectly, but as I went on to the second one is when the issues started once more. Neither the tilt or the FSR were working, so I tested with a multimeter if the sensors were getting any voltage or if the board shorted; the sensors were getting energy and the board was not shorted, so I was left very confused. Because I was a bit frustrated I started working on the battery for the receiver circuit, which would allow my mobile device to be actually mobile and not wired. I basically soldered a button and a mini JST connector to the bottom of the Xiao S3 and circuit, as well as another JST connector to a lipo battery charger, so if I ran out of battery, I would be able to charge it without having to solder and desolder anything. And just like that the circuit was now independent and I could turn it on and off with a button so I wouldn’t waste too much battery.  
 
@@ -531,11 +531,35 @@ Having the receiver code done meant I had to face the sender circuit again, but 
 
 Because I didn’t have time, I unfortunately didn’t attach the sensors to the necklace itself, but it’s a very good motivation to continue this project onwards.
 
-![](/images/2026/isidora-pesce/Final%20Project/c246666e408d8742f0b425db.jpeg)
+![](/images/2026/isidora-pesce/final-project/c246666e408d8742f0b425db.jpeg)
 
-![](/images/2026/isidora-pesce/Final%20Project/dd431bc3be2c24362061d4b3.jpeg)
+![](/images/2026/isidora-pesce/final-project/dd431bc3be2c24362061d4b3.jpeg)
 
 (Pictures of the "finished" project (I will continue to work on it)).  
+
+![](/images/2026/isidora-pesce/final-project/1ab4e40f2584fdc96875c6bb.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/3b9aaaf0c487b440616993f5.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/07d25e25e722e944d67f4dd8.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/27a8f277bc2a46176e318c97.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/86bea4b0c7dfe2bcb1965d65.jpg)
+
+![](/images/2026/isidora-pesce/final-project/240fb27b32ce495b7291c00f.jpg)
+
+![](/images/2026/isidora-pesce/final-project/cfc1bd4aa57e1f0b7c5d1d3d.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/d1b65c4d02b48c7f5cbae7f6.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/ed1b49588803068aec2719a3.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/fcf68de186c00c6d07a29221.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/c246666e408d8742f0b425db.jpeg)
+
+![](/images/2026/isidora-pesce/final-project/dd431bc3be2c24362061d4b3.jpeg)
 
 # Changes and future ideas:
 
