@@ -11,7 +11,7 @@ draft: false
 ---
 ## Description
 
-*A wearable electronic Hat*
+**A wearable electronic hat controller**
 
 To most people, a hat is an accessory that complements their outfit, or serves a purpose when out and about. For example, providing warmth to the head. For me, specifically wide-brim hats, they have always been a statement in my personal style. This translated into being a core part of my artistic identity. Not only is it part of my performance outfit, it creates a safe space on stage and is the main artifact that equips the performance character. My project gives ‘life’ to the hat, upgrading it from a static hat into a ‘live’ presence of its own.
 
