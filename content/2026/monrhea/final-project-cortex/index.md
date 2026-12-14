@@ -23,7 +23,7 @@ Within this project, the hat was explored through both Computational Art and Des
 
 *The technical process for physical computing is below (after the reflection notes) or read through my [notion documentation page](https://app.notion.com/p/MONRHEA-s-Wearable-Electronic-Hat-V5-40850833cf5e80f2bf55fb96d74c0c94) which includes the Computational Art and Design set up and all the 'raw' notes that I captured through the journey in the miscellaneous notes page.*  
 
-[*Computational Art Live Demonstration Video*](https://youtu.be/VBETC1ErV-Q)
+[*Computational Art and Design Live Demonstration Video*](https://youtu.be/VBETC1ErV-Q)
 
 ![MAUREEN NGURE - THE \[CORTEXT\]_V1.png](/images/2026/monrhea/5eafc00fd678ed22d5a81e56.png)
 
@@ -45,7 +45,9 @@ Powering the circuit without wired cable connection from the laptop needed a Pow
 
 For the physical media, paper prototyping was very useful, learned from Interaction Design Course, to quickly visualize ideas in the physical form. I used cardboards, like fitting the paper on my head to measure the height of the crown with a cardboard box inserted which would hold the board. I also made a mini version prototype emulating my current hat with the PlexiGlas material to test whether it would be possible to use the material and placement of the LEDs. For the crown of the hat, I had to use 3D printing as I needed curves. 3D modeling was the most challenging part, creating models on Rhino 8 that were “clean”, didn’t have open polysurfaces and had all curves closed. Laser cutting was useful for the brim of the hat and designing edgy cuts into it in Adobe Illustrator and using Lightburn software to print. The most challenging part was figuring out how I would open and close the hat to access the electronic board without the top falling off.
 
-Debugging was also a big part of the learning process. My electronic board worked, the lights lit up, but there was an issue with the sensor connection. It did connect one time or another, but there were issues with it. For example, connecting the blue and yellow cables to the XBee was wrong. A way to debug is loading sensor reading code only to see if it works; if it does, check on the next thing that could be the issue. Also, my soldering was not as strong and needed to reinforce them. This process helped me understand that the circuit, code, sensor, LEDs, and physical structure all need to work together for the hat to function as a wearable electronic controller.
+Debugging was also a big part of the learning process. My electronic board worked, the lights lit up, but there was an issue with the sensor connection. It did connect one time or another, but there were issues with it. For example, connecting the blue and yellow qwicc cables to the XBee was wrong. A way to debug is loading sensor reading code only to see if it works; if it does, check on the next thing that could be the issue. Also, my soldering was not as strong and needed to reinforce them. 
+
+The whole process was a huge learning curve, including the tensions that occurred that helped me understand circuit building, coding, sensors, LEDs, and physical structure, working together for the hat to function as a wearable electronic controller.
 
 > Statement of AI use. 
 >
