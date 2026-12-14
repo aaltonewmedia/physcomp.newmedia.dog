@@ -1,7 +1,9 @@
 ---
-title: WEEK 1
+title: "WEEK 1: LED COUNTER"
 date: 2026-10-27T20:46:00Z
-showBgImage: false
+authors:
+  - "[MONRHEA]"
+showBgImage: true
 showComments: true
 heroStyle: background
 draft: false
