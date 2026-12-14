@@ -537,30 +537,6 @@ Because I didn’t have time, I unfortunately didn’t attach the sensors to the
 
 (Pictures of the "finished" project (I will continue to work on it)).  
 
-![](/images/2026/isidora-pesce/final-project/1ab4e40f2584fdc96875c6bb.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/3b9aaaf0c487b440616993f5.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/07d25e25e722e944d67f4dd8.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/27a8f277bc2a46176e318c97.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/86bea4b0c7dfe2bcb1965d65.jpg)
-
-![](/images/2026/isidora-pesce/final-project/240fb27b32ce495b7291c00f.jpg)
-
-![](/images/2026/isidora-pesce/final-project/cfc1bd4aa57e1f0b7c5d1d3d.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/d1b65c4d02b48c7f5cbae7f6.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/ed1b49588803068aec2719a3.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/fcf68de186c00c6d07a29221.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/c246666e408d8742f0b425db.jpeg)
-
-![](/images/2026/isidora-pesce/final-project/dd431bc3be2c24362061d4b3.jpeg)
-
 # Changes and future ideas:
 
 - Implementing the sensors on the necklace.
