@@ -1,7 +1,9 @@
 ---
 title: PROJECT PROPOSAL - THE [CORTEX]
 date: 2026-11-11T23:08:00Z
-showBgImage: false
+authors:
+  - "[MONRHEA]"
+showBgImage: true
 showComments: true
 heroStyle: background
 draft: false
